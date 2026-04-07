@@ -3,7 +3,7 @@
 ## 项目说明
 
 - 项目报告书：[`SYSU_Gaming_项目报告书.md`](./SYSU_Gaming_项目报告书.md)
-- Demo 视频：https://www.bilibili.com/
+- Demo 视频：【[NVIDIA DGX  Spark Hackathon][SYSU Gaming]《基于 NVIDIA DGX Spark 的化工巡检辅助 Claw》】 https://www.bilibili.com/video/BV1EqDeBXEr1/?share_source=copy_web&vd_source=2b570b7f29e278aebeadac9d8b0ce174
 
 ## 文件夹构成
 
