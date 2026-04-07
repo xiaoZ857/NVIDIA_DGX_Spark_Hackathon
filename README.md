@@ -11,6 +11,5 @@
 - `data/`：点位数据、图片清单、mock 数据和演示图片。
 - `demo_output/`：示例输出结果与巡检报告。
 - `Instrument_Inspection_Trolley/`：巡检知识库、RAG 相关脚本与本地向量库文件。
-
 - `架构图.png`：项目架构示意图。
 
