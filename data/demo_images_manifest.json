@@ -1,0 +1,46 @@
+{
+  "images": [
+    {
+      "file": "data/demo_images/pressure_gauge_normal_1.png",
+      "instrument_type": "弹簧管压力计",
+      "label": "normal",
+      "note": "带预警色带的弹簧管压力表正常图"
+    },
+    {
+      "file": "data/demo_images/pressure_gauge_normal_2.png",
+      "instrument_type": "弹簧管压力计",
+      "label": "normal",
+      "note": "普通弹簧管压力表正常图"
+    },
+    {
+      "file": "data/demo_images/flowmeter_normal_1.jpeg",
+      "instrument_type": "转子流量计",
+      "label": "normal",
+      "note": "正常工作的转子流量计图，图中也出现压力表"
+    },
+    {
+      "file": "data/demo_images/flowmeter_normal_2.jpeg",
+      "instrument_type": "转子流量计",
+      "label": "normal",
+      "note": "普通转子流量计正常图"
+    },
+    {
+      "file": "data/demo_images/digital_power_abnormal_1.jpeg",
+      "instrument_type": "BIO-RAD PowerPac Basic 数字电源仪",
+      "label": "abnormal",
+      "note": "数字电源仪异常图，屏幕报错"
+    },
+    {
+      "file": "data/demo_images/digital_meter_normal_1.jpeg",
+      "instrument_type": "数字仪表",
+      "label": "normal",
+      "note": "正常工作的数字浓度计"
+    },
+    {
+      "file": "data/demo_images/digital_meter_normal_2.jpeg",
+      "instrument_type": "数字仪表",
+      "label": "normal",
+      "note": "正常工作的数字万能表"
+    }
+  ]
+}

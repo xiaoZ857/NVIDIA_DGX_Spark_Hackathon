@@ -1,0 +1,50 @@
+{
+  "A": {
+    "capture_file": "mock/A_pressure_ok.jpg",
+    "instrument_type_detected": "弹簧管压力计",
+    "reading": "0.42MPa",
+    "status": "normal",
+    "evidence": [
+      "指针位于工艺允许范围内",
+      "表盘清晰可读",
+      "外观完整无裂纹",
+      "接头处无泄漏痕迹"
+    ]
+  },
+  "B": {
+    "capture_file": "mock/B_flow_ok.jpg",
+    "instrument_type_detected": "转子流量计",
+    "reading": "25L/min",
+    "status": "normal",
+    "evidence": [
+      "浮子处于合理量程范围",
+      "玻璃管体透明清晰",
+      "安装保持垂直",
+      "未见漏液或异常气泡"
+    ]
+  },
+  "C": {
+    "capture_file": "mock/C_power_alarm.jpg",
+    "instrument_type_detected": "BIO-RAD PowerPac Basic 数字电源仪",
+    "reading": "E1",
+    "status": "abnormal",
+    "evidence": [
+      "屏幕出现字母型错误码",
+      "不属于正常纯数字显示",
+      "触发设备异常告警条件"
+    ],
+    "requires_human_intervention": true,
+    "repair_feedback": "人工已检查线路并恢复输出连接",
+    "recheck": {
+      "capture_file": "mock/C_power_ok_after_repair.jpg",
+      "reading": "98",
+      "status": "normal",
+      "evidence": [
+        "屏幕恢复纯数字显示",
+        "读数落在安全阈值区间内",
+        "复检后未见新的异常报错"
+      ]
+    }
+  }
+}
+

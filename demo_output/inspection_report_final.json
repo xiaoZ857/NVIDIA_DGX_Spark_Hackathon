@@ -1,0 +1,264 @@
+{
+  "task": "巡检危险的有机化学制备设备",
+  "mode": "inspection_run",
+  "plan": {
+    "task": "巡检危险的有机化学制备设备",
+    "matched": true,
+    "target_points": [
+      {
+        "point_id": "A",
+        "equipment_name": "有机合成反应釜",
+        "equipment_type": "反应设备",
+        "instrument_type": "弹簧管压力计",
+        "risk_level": "high",
+        "risk_score": 9.4,
+        "history_anomaly_score": 0.7,
+        "priority_score": 46.89,
+        "coords": {
+          "row": 1,
+          "col": 1,
+          "x": 0,
+          "y": 0
+        },
+        "qr_code": "CHEM-A-001",
+        "inspection_priority": 1,
+        "standard": {
+          "matched": true,
+          "name": "弹簧管压力计",
+          "source": "Instrument_Inspection_Trolley/chunk1_spring_pressure.md",
+          "summary": {
+            "normal": [
+              "读数情况：识别到的当前数值在工艺允许的阈值范围内，且未超过表盘的最大量程上限。",
+              "指针状态：指针指示准确无明显偏差，若当前处于停机状态，指针应归位于零点位置。",
+              "表盘外观：表盘内部刻度清晰可读；外部玻璃面罩完好，没有裂纹或破碎；表壳整体完整，没有发生物理变形。",
+              "密封情况：仪表及接头部位干燥干净，无明显的漏油、漏水痕迹，接头处于牢固连接状态。"
+            ],
+            "abnormal": [
+              "读数异常：指针超出最大刻度（超量程/爆表），或者读数明显不符合当前工艺实际情况。",
+              "指针异常：从图像中观察到指针发生物理弯曲。",
+              "表盘问题：表盘上的刻度线或数字模糊不清、发生脱落；表盘玻璃发生破裂；内部进水导致起雾，遮挡视线。",
+              "结构与泄漏：表壳发生明显变形或遭受严重腐蚀；接头处有明显的液体漏出痕迹。"
+            ]
+          }
+        },
+        "recommended_action": "到达点位后采集仪表图像，依据正常/异常标准判定；若命中异常标准则立即告警并请求人工复检。"
+      },
+      {
+        "point_id": "C",
+        "equipment_name": "电泳电源控制柜",
+        "equipment_type": "电源设备",
+        "instrument_type": "BIO-RAD PowerPac Basic 数字电源仪",
+        "risk_level": "high",
+        "risk_score": 9.8,
+        "history_anomaly_score": 0.9,
+        "priority_score": 41.63,
+        "coords": {
+          "row": 1,
+          "col": 3,
+          "x": 2,
+          "y": 0
+        },
+        "qr_code": "CHEM-C-003",
+        "inspection_priority": 3,
+        "standard": {
+          "matched": true,
+          "name": "BIO-RAD PowerPac Basic 数字电源仪",
+          "source": "Instrument_Inspection_Trolley/chunk3_digital_power.md",
+          "summary": {
+            "normal": [
+              "屏幕状态：中央的红色LED屏幕正常点亮，且显示的是纯数字。",
+              "读数情况：OCR提取的屏幕数字在当前工艺允许的安全阈值范围内。",
+              "外观与连接：设备外壳完整无破损；左侧或右侧的红色与黑色电源线缆插头完全插入孔内，无脱落迹象。"
+            ],
+            "abnormal": [
+              "屏幕故障：屏幕未点亮（黑屏死机或断电）。",
+              "读数越界：提取到的纯数字大于设定的上限阈值或小于设定的下限阈值。",
+              "报出错误码：识别到屏幕显示的不是常规数字，而是包含英文字母的故障报错代码，这意味着设备已检测到系统异常并强制停止了运行。"
+            ]
+          }
+        },
+        "recommended_action": "到达点位后采集仪表图像，依据正常/异常标准判定；若命中异常标准则立即告警并请求人工复检。"
+      },
+      {
+        "point_id": "B",
+        "equipment_name": "溶剂输送计量单元",
+        "equipment_type": "输送设备",
+        "instrument_type": "转子流量计",
+        "risk_level": "high",
+        "risk_score": 8.6,
+        "history_anomaly_score": 0.4,
+        "priority_score": 39.66,
+        "coords": {
+          "row": 1,
+          "col": 2,
+          "x": 1,
+          "y": 0
+        },
+        "qr_code": "CHEM-B-002",
+        "inspection_priority": 2,
+        "standard": {
+          "matched": true,
+          "name": "转子流量计",
+          "source": "Instrument_Inspection_Trolley/chunk2_flowmeter.md",
+          "summary": {
+            "normal": [
+              "读数状态：浮子所在高度对应的数值，位于合理的工艺允许范围内。",
+              "管体情况：玻璃管体透明、视野清晰，可以无障碍地观察到内部浮子的位置；管内壁干净，无明显的污垢或结垢现象。",
+              "安装与密封：流量计整体呈垂直状态安装（无倾斜）；上下接口处干燥无泄漏痕迹。"
+            ],
+            "abnormal": [
+              "读数异常：浮子冲顶（超出最大量程）。",
+              "浮子异常：画面中明显看出浮子发生偏移，贴靠在玻璃管内壁上（不在中心位置）。",
+              "管体问题：玻璃管体发黄、浑浊，导致无法看清内部刻度和浮子；管内壁附着严重结垢；或者玻璃管体出现破裂。",
+              "安装与泄漏：流量计整体发生明显倾斜（未垂直安装）；上下接口处有明显漏液痕迹；管内充满大量的异常气泡（影响读数）。"
+            ]
+          }
+        },
+        "recommended_action": "到达点位后采集仪表图像，依据正常/异常标准判定；若命中异常标准则立即告警并请求人工复检。"
+      }
+    ],
+    "route": {
+      "route": [
+        {
+          "point_id": "A",
+          "equipment_name": "有机合成反应釜",
+          "coords": {
+            "row": 1,
+            "col": 1,
+            "x": 0,
+            "y": 0
+          },
+          "priority_score": 46.89,
+          "step_distance": 0
+        },
+        {
+          "point_id": "C",
+          "equipment_name": "电泳电源控制柜",
+          "coords": {
+            "row": 1,
+            "col": 3,
+            "x": 2,
+            "y": 0
+          },
+          "priority_score": 41.63,
+          "step_distance": 2
+        },
+        {
+          "point_id": "B",
+          "equipment_name": "溶剂输送计量单元",
+          "coords": {
+            "row": 1,
+            "col": 2,
+            "x": 1,
+            "y": 0
+          },
+          "priority_score": 39.66,
+          "step_distance": 1
+        }
+      ],
+      "estimated_manhattan_distance": 3.0
+    },
+    "execution_checklist": [
+      "确认本次巡检目标点位和优先级",
+      "按规划顺序逐点位采集仪表图像",
+      "对每个点位调用对应仪表标准进行判定",
+      "记录正常/异常结果及依据",
+      "异常时触发人工介入并保留复检入口",
+      "汇总生成巡检报告"
+    ],
+    "planning_strategy": {
+      "name": "risk_priority_first",
+      "description": "结合语义匹配、设备风险分值和历史异常分值，对巡检点位进行风险优先级排序。"
+    },
+    "decision_strategy": {
+      "name": "rule_constrained_multimodal_inspection",
+      "description": "视觉模型输出结构化结果，结合文本RAG中的巡检规则完成最终判定。"
+    }
+  },
+  "inspection_logs": [
+    {
+      "point_id": "A",
+      "equipment_name": "有机合成反应釜",
+      "instrument_type": "弹簧管压力计",
+      "capture_file": "captures/A_pressure_ok.jpg",
+      "reading": "0.42MPa",
+      "status": "normal",
+      "evidence": [
+        "指针位于工艺允许范围内",
+        "表盘清晰可读",
+        "外观完整无裂纹",
+        "接头处无泄漏痕迹"
+      ],
+      "action": "记录正常结果并继续下一个点位"
+    },
+    {
+      "point_id": "C",
+      "equipment_name": "电泳电源控制柜",
+      "instrument_type": "BIO-RAD PowerPac Basic 数字电源仪",
+      "capture_file": "captures/C_power_alarm.jpg",
+      "reading": "E1",
+      "status": "abnormal",
+      "evidence": [
+        "屏幕出现字母型错误码",
+        "不属于正常纯数字显示",
+        "触发设备异常告警条件"
+      ],
+      "action": "触发异常告警并等待人工处理",
+      "human_intervention": {
+        "required": true,
+        "feedback": "人工已检查线路并恢复输出连接",
+        "recheck": {
+          "capture_file": "captures/C_power_ok_after_repair.jpg",
+          "reading": "98",
+          "status": "normal",
+          "evidence": [
+            "屏幕恢复纯数字显示",
+            "读数落在安全阈值区间内",
+            "复检后未见新的异常报错"
+          ]
+        }
+      }
+    },
+    {
+      "point_id": "B",
+      "equipment_name": "溶剂输送计量单元",
+      "instrument_type": "转子流量计",
+      "capture_file": "captures/B_flow_ok.jpg",
+      "reading": "25L/min",
+      "status": "normal",
+      "evidence": [
+        "浮子处于合理量程范围",
+        "玻璃管体透明清晰",
+        "安装保持垂直",
+        "未见漏液或异常气泡"
+      ],
+      "action": "记录正常结果并继续下一个点位"
+    }
+  ],
+  "alerts": [
+    {
+      "point_id": "C",
+      "equipment_name": "电泳电源控制柜",
+      "reason": "命中异常判定标准，需要人工介入",
+      "initial_reading": "E1",
+      "repair_feedback": "人工已检查线路并恢复输出连接"
+    }
+  ],
+  "report": {
+    "task": "巡检危险的有机化学制备设备",
+    "total_points": 3,
+    "normal_points": 2,
+    "abnormal_points": 1,
+    "recovered_after_repair": 1,
+    "summary": [
+      "A点位正常，读数0.42MPa",
+      "C点位初检异常（读数E1），人工处理后复检正常（读数98）",
+      "B点位正常，读数25L/min"
+    ],
+    "recommendations": [
+      "继续保留高风险点位A/B/C为优先巡检对象",
+      "对数字电源仪类设备增加异常码专项检查"
+    ],
+    "final_status": "completed_with_repair"
+  }
+}

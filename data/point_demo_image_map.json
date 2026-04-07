@@ -1,0 +1,18 @@
+{
+  "A": {
+    "image": "data/demo_images/pressure_gauge_normal_1.png",
+    "expected_instrument_type": "弹簧管压力计",
+    "expected_status": "normal"
+  },
+  "B": {
+    "image": "data/demo_images/flowmeter_normal_1.jpeg",
+    "expected_instrument_type": "转子流量计",
+    "expected_status": "normal"
+  },
+  "C": {
+    "image": "data/demo_images/digital_power_abnormal_1.jpeg",
+    "expected_instrument_type": "BIO-RAD PowerPac Basic 数字电源仪",
+    "expected_status": "abnormal"
+  }
+}
+
